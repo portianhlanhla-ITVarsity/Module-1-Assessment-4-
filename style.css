@@ -1,0 +1,19 @@
+table{
+    width: 800px;
+    border-spacing: 20px;
+    
+}
+
+th{
+    text-align: center;
+}
+
+table{
+    background: blueviolet; 
+    border: 1px solid #000;
+}
+
+td{
+    padding: 10px;
+    border-color: blue;
+}
